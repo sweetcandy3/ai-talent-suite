@@ -1,0 +1,7 @@
+streamlit
+langchain-ollama
+pymupdf
+pandas
+wordcloud
+matplotlib
+plotly
